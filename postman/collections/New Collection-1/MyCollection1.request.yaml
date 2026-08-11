@@ -1,0 +1,18 @@
+$kind: http-request
+name: MyCollection1
+url: http://127.0.0.1:8000/createposts
+method: POST
+body:
+  type: json
+  content: "{\r
+
+    \    \"title\": \"top beaches in Kenya\",\r
+
+    \    \"content\": \"check out this beaches\",\r
+
+    \    \"published\": true,\r
+
+    \    \"rating\": 4\r
+
+    }"
+order: 1784931120518
